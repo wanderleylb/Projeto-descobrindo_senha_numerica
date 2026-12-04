@@ -1,0 +1,62 @@
+
+/* Configurações gerais da página */
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Caixa principal */
+.container {
+    background-color: #222;
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* Título */
+h1 {
+    color: #00cc88;
+}
+
+/* Campo de digitação */
+input {
+    padding: 12px;
+    width: 80%;
+    font-size: 20px;
+    text-align: center;
+    margin: 15px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Botão */
+button {
+    background-color: #00aa77;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #008855;
+}
+
+/* Área de resultado */
+#resultado {
+    background-color: #333;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+/* Destaque da senha encontrada */
+.sucesso {
+    color: #00cc88;
+}

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Descobrindo Senha</title>
+
+    <!-- Conecta o arquivo CSS -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🔐 Descobrindo Senha</h1>
+
+        <p>
+            Digite uma senha numérica de 4 dígitos
+            para iniciar a descoberta.
+        </p>
+
+        <!-- Campo para informar a senha -->
+        <input
+            type="password"
+            id="senha"
+            maxlength="4"
+            placeholder="Ex: 2580"
+        >
+
+        <br>
+
+        <!-- Botão que chama a função JavaScript -->
+        <button onclick="descobrirSenha()">
+            Descobrir Senha
+        </button>
+
+        <!-- Local onde será apresentado o resultado -->
+        <div id="resultado"></div>
+
+    </div>
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+Desafio para os alunos
+
+Depois que o projeto estiver funcionando, proponha algumas modificações:
+1. Alterar o programa para descobrir senhas de três dígitos.
+2. Modificar para descobrir senhas de cinco dígitos.
+3. Exibir quantas possibilidades existem no total.
+4. Descobrir qual senha exige 10.000 tentativas.
+5. Explicar por que senhas maiores são mais difíceis de descobrir.
+
+Uma observação didática: essa versão testa as combinações rapidamente e de forma sequencial. É uma simulação local de força bruta, utilizando apenas uma senha fictícia digitada pelo aluno. Não deve ser utilizada para tentar descobrir senhas de sistemas ou contas de terceiros.
